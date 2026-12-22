@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.sqlite3
+# Angular / Node
+node_modules/
+dist/
+.angular/
+# Otros
+.env
+.vscode/
+.DS_Store
